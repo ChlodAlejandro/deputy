@@ -658,9 +658,9 @@ function initSinglePageWorkflowDialog() {
 								'deputy.ia.content.hide.pd' :
 								'deputy.ia.content.hide',
 							this.page.getPrefixedText(),
-							this.data.startSection?.anchor,
+							this.data.startSection?.anchor ?? 'top',
 							this.data.startSection?.line,
-							this.data.endSection?.anchor,
+							this.data.endSection?.anchor ?? 'top',
 							this.data.endSection?.line,
 							...( this.data.presumptive ? [
 								window.InfringementAssistant.wikiConfig
